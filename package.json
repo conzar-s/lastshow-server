@@ -1,0 +1,23 @@
+{
+  "name": "lastshow-server",
+  "version": "1.0.0",
+  "description": "Private server and custom client for The Last Show",
+  "keywords": [
+    "game"
+  ],
+  "homepage": "https://github.com/conzar-s/lastshow-server#readme",
+  "bugs": {
+    "url": "https://github.com/conzar-s/lastshow-server/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/conzar-s/lastshow-server.git"
+  },
+  "license": "BSD-2-Clause",
+  "author": "Conzer",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
